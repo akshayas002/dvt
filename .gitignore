@@ -60,3 +60,5 @@ htmlcov/
 db.sqlite
 
 *.csv
+*.jpeg
+*.jpg
